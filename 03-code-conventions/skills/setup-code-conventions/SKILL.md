@@ -33,10 +33,10 @@ Keep the scope open: the scan covers what already exists, but the team may want 
 When done, generate `codestyles.md` (see output format) and place it at:
 
 ```
-<skills-dir>/code-conventions/codestyles.md
+<output-dir>/code-conventions/codestyles.md
 ```
 
-Ask the user to confirm the path if unsure.
+Read `output-dir` from the project's `CLAUDE.md` (set during the bootstrap step). If it's not defined, ask the user for the path and suggest running `setup-output-dir` first.
 
 ---
 
