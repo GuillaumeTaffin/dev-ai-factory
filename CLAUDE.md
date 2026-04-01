@@ -15,4 +15,13 @@ Artifacts within each step are formatted as **coding agent skills**: `skills/<sk
 When adding a new step:
 - Create a `NN-<step-name>/` directory
 - Place skills under `NN-<step-name>/skills/<skill-name>/SKILL.md`
-- Add the step to `team-setup-flow.md` with a short description of its purpose
+- Add the step to `index.md` with a short description of its purpose
+
+## Target project config
+
+The setup flow writes an `output-dir` property to the target project's `CLAUDE.md`. This tells agents where to place work artifacts (plans, PRDs, task breakdowns, etc.) — not skills or config files, which go in their normal locations. The format is:
+
+```
+## dev-ai-factory config
+output-dir: <path-relative-to-project-root>
+```

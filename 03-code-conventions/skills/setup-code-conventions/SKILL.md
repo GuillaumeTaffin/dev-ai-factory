@@ -30,11 +30,7 @@ Then work through the topics below, but only record answers that represent a rea
 
 Keep the scope open: the scan covers what already exists, but the team may want to define conventions for areas not yet present in the codebase. Don't limit the interview to what was observed.
 
-When done, generate `codestyles.md` (see output format) and place it at:
-
-```
-<skills-dir>/code-conventions/codestyles.md
-```
+When done, generate `codestyles.md` (see output format) and place it next to the `code-conventions` skill in the project's skills directory.
 
 Ask the user to confirm the path if unsure.
 

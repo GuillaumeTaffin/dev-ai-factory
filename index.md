@@ -6,6 +6,14 @@ Follow the steps in order. Each links to a directory with its own `index.md` des
 
 ---
 
+## Prerequisites
+
+### [00 — Bootstrap](./00-bootstrap/index.md)
+
+Set the `output-dir` — the path where agents should write work artifacts (plans, PRDs, task breakdowns, etc.). Run `setup-output-dir` once, and the value is stored in the project's `CLAUDE.md`.
+
+---
+
 ## Steps
 
 ### [01 — Core Rules](./01-core-rules/index.md)
@@ -24,4 +32,14 @@ Project-specific conventions defined with the team: naming, structure, patterns,
 
 ---
 
-> More steps coming. Each will cover a distinct layer of the team setup: roles & personas, project conventions, tooling defaults, and more.
+### [04 — Commit Conventions](./04-commit-conventions/index.md)
+
+How the team writes commits. Covers message format, granularity, and linking to tickets and artifacts. Good commits make the git tree a navigable index — each entry has a clear purpose and useful context.
+
+### [05 — Changelog](./05-changelog/index.md)
+
+How the team tracks user-facing changes across releases. Defines the changelog format, what qualifies as an entry, and when entries are written. Builds on commit conventions to bridge the gap between commit detail and release communication.
+
+### [06 — PR Workflow](./06-pr-workflow/index.md)
+
+How the team creates pull requests. Covers title format, description structure (Why/What/How), ticket references, and tool integration. PRs become a knowledge artifact — easy to review, easy to discover later. Adapts to the team's VCS platform and issue tracker.
