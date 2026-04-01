@@ -83,13 +83,9 @@ Key questions:
 
 ## Output Format
 
-Generate `pr-conventions.md` and place it at:
+Generate `pr-conventions.md` and place it next to the `create-pr` skill in the project's skills directory.
 
-```
-<output-dir>/pr-workflow/pr-conventions.md
-```
-
-Read `output-dir` from the project's `CLAUDE.md`. If not set, ask the user for the path.
+Ask the user to confirm the path if unsure.
 
 ```markdown
 # PR Conventions

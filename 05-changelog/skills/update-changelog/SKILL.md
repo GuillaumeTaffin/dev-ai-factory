@@ -16,21 +16,6 @@ When you make a change that warrants a changelog entry, update the project's cha
 3. **Write the entry** — follow the agreed format. Focus on what changed from the user's or developer's perspective, not implementation details.
 4. **Place it correctly** — typically under an "Unreleased" heading at the top, or as specified in the conventions.
 
-## Defaults (when conventions file is missing or empty)
-
-If no conventions are defined, use Keep a Changelog format:
-
-- File: `CHANGELOG.md` at project root
-- Group entries under: Added, Changed, Deprecated, Removed, Fixed, Security
-- Maintain an `## [Unreleased]` section at the top
-- Write entries as bullet points in past tense
-- Only include user-facing changes
-
-## What Makes a Good Entry
-
-- **Audience-focused**: describe the impact, not the implementation
-- **Concise**: one line per change, with enough context to understand it
-- **Grouped**: related changes under the appropriate category
-- **Linked**: reference the PR or issue when available
+The `changelog-conventions.md` file is required. If it is missing, stop and ask the user to run `setup-changelog` first.
 
 </update-changelog>

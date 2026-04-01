@@ -19,11 +19,9 @@ When adding a new step:
 
 ## Target project config
 
-Setup skills write a property `output-dir` to the target project's `CLAUDE.md`. This tells all subsequent skills where to place generated artifacts. The format is:
+The setup flow writes an `output-dir` property to the target project's `CLAUDE.md`. This tells agents where to place work artifacts (plans, PRDs, task breakdowns, etc.) — not skills or config files, which go in their normal locations. The format is:
 
 ```
 ## dev-ai-factory config
 output-dir: <path-relative-to-project-root>
 ```
-
-Skills that generate files should read `output-dir` from the target project's `CLAUDE.md` and use it as the base path. If it's not set, fall back to asking the user.

@@ -16,11 +16,6 @@ That file records the team's explicit agreements about:
 
 Apply these conventions to every commit you create. When in doubt, favor clarity and purpose over mechanical compliance — the goal is a git history that's useful to read, not just syntactically correct.
 
-If `commit-conventions.md` is empty or missing, fall back to these defaults:
-- Write a clear, imperative subject line (< 72 chars)
-- Separate subject from body with a blank line
-- Use the body to explain **why**, not what
-- Reference related tickets or issues when applicable
-- One logical change per commit
+The `commit-conventions.md` file is required. If it is missing, stop and ask the user to run `setup-commit-conventions` first.
 
 </commit-conventions>

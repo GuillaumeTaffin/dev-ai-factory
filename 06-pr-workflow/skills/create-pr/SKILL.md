@@ -82,17 +82,7 @@ Apply any additional conventions:
 - Labels if applicable
 - Base branch per project convention
 
----
-
-## Defaults (when conventions file is missing or empty)
-
-If no conventions are defined:
-- Detect the VCS platform from git remotes
-- Use `gh pr create` for GitHub, `glab mr create` for GitLab
-- Title: clear, imperative summary of the change
-- Description: Why/What/How template
-- Ask for ticket reference if branch name contains a ticket-like pattern
-- Target the default branch (`main` or `develop`)
+The `pr-conventions.md` file is required. If it is missing, stop and ask the user to run `setup-pr-workflow` first.
 
 ---
 

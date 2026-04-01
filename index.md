@@ -8,11 +8,9 @@ Follow the steps in order. Each links to a directory with its own `index.md` des
 
 ## Prerequisites
 
-Before running any numbered step, configure the basics that the rest of the flow depends on.
-
 ### [00 — Bootstrap](./00-bootstrap/index.md)
 
-Set the `output-dir` — the path in the target project where all generated artifacts (skills, conventions, templates) will be written. Every subsequent step uses this path. Run `setup-output-dir` once, and the value is stored in the project's `CLAUDE.md`.
+Set the `output-dir` — the path where agents should write work artifacts (plans, PRDs, task breakdowns, etc.). Run `setup-output-dir` once, and the value is stored in the project's `CLAUDE.md`.
 
 ---
 

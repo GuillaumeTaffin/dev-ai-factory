@@ -2,18 +2,15 @@
 
 ## Purpose
 
-Configure the foundational settings that all subsequent setup steps depend on. This is not a "layer" of team configuration — it's the prerequisite plumbing that makes the rest of the flow work.
-
-Run this before any numbered step.
+Establish foundational team configuration that agents need before any workflow step runs. This is part of the team setup — it defines shared settings that shape how agents work in this project.
 
 ## What belongs here
 
-Settings and paths that other steps need to function:
+Team-level settings that agents reference during their work:
 
-- Where generated artifacts should be written (`output-dir`)
-- Any project-level config that the setup flow itself depends on
+- Where agents should write work artifacts (`output-dir`) — plans, PRDs, task breakdowns, research notes
 
-**What does not belong here**: team philosophy, coding rules, conventions, or workflow definitions. Those are steps.
+**What does not belong here**: coding philosophy (that's `core-rules`), conventions, or workflow definitions. Those are steps.
 
 ## Artifacts
 
@@ -23,4 +20,4 @@ Settings and paths that other steps need to function:
 
 ## How to use
 
-Run `setup-output-dir` once at the start of project setup. It will ask where artifacts should go and write the path to your project's `CLAUDE.md`. All subsequent steps read this path automatically.
+Run `setup-output-dir` once at the start of project setup. It will ask where agents should place work artifacts and write the path to your project's `CLAUDE.md`.

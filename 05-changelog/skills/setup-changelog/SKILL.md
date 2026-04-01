@@ -65,13 +65,9 @@ Key questions:
 
 ## Output Format
 
-Generate `changelog-conventions.md` and place it at:
+Generate `changelog-conventions.md` and place it next to the `update-changelog` skill in the project's skills directory.
 
-```
-<output-dir>/changelog/changelog-conventions.md
-```
-
-Read `output-dir` from the project's `CLAUDE.md`. If not set, ask the user for the path.
+Ask the user to confirm the path if unsure.
 
 ```markdown
 # Changelog Conventions

@@ -73,13 +73,9 @@ Key questions:
 
 ## Output Format
 
-Generate `commit-conventions.md` and place it at:
+Generate `commit-conventions.md` and place it next to the `commit-conventions` skill in the project's skills directory.
 
-```
-<output-dir>/commit-conventions/commit-conventions.md
-```
-
-Read `output-dir` from the project's `CLAUDE.md`. If not set, ask the user for the path.
+Ask the user to confirm the path if unsure.
 
 ```markdown
 # Commit Conventions
